@@ -1,0 +1,14 @@
+# Arduino IDE build output
+build/
+*.elf
+*.hex
+*.bin
+*.map
+
+# Local IDE and editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Arduino local configuration
+arduino-cli.yaml
